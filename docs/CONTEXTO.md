@@ -32,7 +32,7 @@ Fatos detalhados: `docs/CONTEXT_VAULT.md`. Plano: `PLANO_GASPLAB.md`. **Não lei
 - Motion só quando explica causa, relação, estado ou transformação. Respeitar `prefers-reduced-motion`. Sem partículas, WebGL, scroll sequestrado, glow em tudo, autoplay com áudio.
 
 ## Contato e dados
-- WhatsApp: +55 11 96062-4399 (`whatsappUrl` em `lib/content.ts`). E-mail: vinicius@gasplab.com. São Paulo, Brasil.
+- WhatsApp: +55 11 99204-0554 (`whatsappUrl` em `lib/content.ts`). E-mail: vinicius@gasplab.com. São Paulo, Brasil.
 - Instagram @gasplab, @vini_gasparello. LinkedIn do fundador: https://www.linkedin.com/in/vinicius-henrique-5b8a35173/
 - Cal.com: via `NEXT_PUBLIC_CAL_URL` (ainda não existe → fallback WhatsApp).
 - Dados do diagnóstico (nome, contato, gargalo) **nunca** vão para analytics.

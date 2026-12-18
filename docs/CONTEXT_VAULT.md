@@ -14,7 +14,7 @@ Classificações: **pública** · **comprovada** · **declarada pelo fundador** 
 | Fundador: Vinícius Gasparello | pública | LinkedIn, Instagram | pública |
 | Instagram @gasplab / @vini_gasparello | pública | perfis inspecionados | pública |
 | E-mail vinicius@gasplab.com | pública | site anterior | pública (domínio de e-mail difere do site — confirmar) |
-| WhatsApp +55 11 96062-4399 | pública | site anterior | pública |
+| WhatsApp +55 11 99204-0554 | pública | número oficial informado pelo Vinícius em 18/12/2026 | pública |
 | Localização: São Paulo, Brasil | pública | site anterior | pública |
 | URL do Cal.com | pendente | — | não publicar até existir |
 

@@ -484,4 +484,4 @@ export const finalCta = {
 // ---------------------------------------------------------------------------
 
 export const whatsappUrl =
-  "https://wa.me/5511960624399?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20GaspLab%20e%20quero%20fazer%20um%20diagn%C3%B3stico.";
+  "https://wa.me/5511992040554?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20GaspLab%20e%20quero%20fazer%20um%20diagn%C3%B3stico.";

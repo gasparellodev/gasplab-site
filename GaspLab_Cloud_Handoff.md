@@ -51,8 +51,8 @@ Regra importante: evitar “sem impacto”, pois toda implantação gera mudanç
 - Instagram do fundador: [@vini_gasparello](https://www.instagram.com/vini_gasparello/)
 - LinkedIn do fundador: [Vinícius Henrique / Vinícius Gasparello](https://www.linkedin.com/in/vinicius-henrique-5b8a35173/)
 - E-mail usado no site atual: `vinicius@gasplab.com`
-- WhatsApp usado no site atual: `+55 11 96062-4399`
-- Link implementado: `https://wa.me/5511960624399`
+- WhatsApp usado no site atual: `+55 11 99204-0554`
+- Link implementado: `https://wa.me/5511992040554`
 - Localização pública usada: São Paulo, Brasil.
 - URL oficial do Cal.com: **ainda não fornecida**.
 
